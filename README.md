@@ -1,7 +1,7 @@
 # LeetCode Progress
 
 ## Overview
-This repository contains my LeetCode solutions and algorithm practice.
+This repository contains solutions and algorithm practice from LeetCode Group#1.
 
 - Total Problems Solved: 30
 - Easy: 23
