@@ -59,4 +59,4 @@ This repository contains solutions and algorithm practice from LeetCode Group#1.
 
 ## Repository Purpose
 
-The purpose of this repository is to document my algorithm practice, improve problem-solving skills, and track my progress throughout the semester.
+The purpose of this repository is to document our algorithm practice, improve problem-solving skills, and track my progress throughout the semester.
